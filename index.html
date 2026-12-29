@@ -159,6 +159,7 @@ h2{font-size:clamp(1.6rem,4vw,2.1rem);letter-spacing:-.03em;margin:0 0 8px}
 .contact .btn.primary{background:#a78bfa;color:#17102e;border-color:transparent}
 footer{padding:32px 0 44px;color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
 footer a{color:var(--muted);font-weight:600;padding:6px 0;display:inline-block}
+@media(max-width:640px){nav .brand{white-space:nowrap;font-size:.95rem}nav a.link{white-space:nowrap;padding:8px 4px;font-size:.82rem}nav a.link[href="#about"],nav a.link[href="#open-source"]{display:none}}
 </style>
 </head>
 <body>
@@ -169,7 +170,7 @@ footer a{color:var(--muted);font-weight:600;padding:6px 0;display:inline-block}
     <a class="link hideS" href="#projects">Projects</a>
     <a class="link" href="#open-source">Open source</a>
     <a class="link hideS" href="#about">About</a>
-      <a href="#certifications">Certifications</a>
+      <a class="link" href="#certifications">Certifications</a>
     <a class="link" href="#contact">Contact</a>
   </div>
 </nav>
